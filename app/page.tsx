@@ -173,12 +173,12 @@ export default async function CareersPage() {
         </div>
       </section>
 
-      <section className={`${fullScreen} relative isolate flex flex-col justify-center overflow-hidden bg-foreground px-6 py-20 text-card md:px-[6vw]`} id="work">
+      <section className={`${fullScreen} relative isolate flex flex-col justify-center overflow-hidden bg-black px-6 py-20 text-white md:px-[6vw]`} id="work">
         <Image src="/Advertising.jpeg" alt="" fill sizes="100vw" className="-z-20 object-cover" />
-        <div className="absolute inset-0 -z-10 bg-foreground/80" aria-hidden="true" />
-        <p className="text-xs font-extrabold uppercase tracking-[0.15em] text-card/60">What we do</p>
+        <div className="absolute inset-0 -z-10 bg-black/75" aria-hidden="true" />
+        <p className="text-xs font-extrabold uppercase tracking-[0.15em] text-white/60">What we do</p>
         <h2 className={headingText}>Advertising that earns attention.</h2>
-        <p className="mt-5 max-w-xl text-lg leading-relaxed text-card/75">
+        <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/75">
           Technology handles the repetitive parts, so our people can focus on strategy, storytelling and the craft that makes a campaign stick.
         </p>
       </section>
@@ -251,11 +251,11 @@ export default async function CareersPage() {
         </ol>
       </section>
 
-      <footer className="bg-foreground px-6 pb-6 pt-14 text-card md:px-[6vw]">
+      <footer className="border-t border-border bg-black px-6 pb-6 pt-14 text-white md:px-[6vw]">
         <div className="flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
           <div>
             <Brand />
-            <p className="mt-3 text-sm text-card/60">Human creativity. Useful intelligence.</p>
+            <p className="mt-3 text-sm text-white/60">Human creativity. Useful intelligence.</p>
           </div>
           <nav className="flex flex-wrap gap-6 text-sm" aria-label="Footer navigation">
             {navLinks.map((link) => (
@@ -265,7 +265,7 @@ export default async function CareersPage() {
           </nav>
           <SocialLinks />
         </div>
-        <div className="mt-10 flex justify-between border-t border-card/15 pt-5 text-xs text-card/60">
+        <div className="mt-10 flex justify-between border-t border-white/15 pt-5 text-xs text-white/60">
           <span>© {new Date().getFullYear()} ADVERAI</span>
           <a href="#top">Back to top ↑</a>
         </div>

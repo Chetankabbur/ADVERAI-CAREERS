@@ -26,15 +26,6 @@ export function JobRoles({ jobs }: { jobs: Position[] }) {
               <span className="role-department">{job.department}</span>
               <span className="role-title">{job.jobTitle}</span>
             </span>
-            <span className="role-meta">
-              <span>{job.jobLocation}</span>
-              <span>{job.employmentType}</span>
-              <span>{job.experienceRequired}</span>
-              <span>
-                {job.numberOfOpenings} {job.numberOfOpenings === 1 ? 'opening' : 'openings'}
-              </span>
-            </span>
-            <ArrowUpRight className="role-arrow" size={19} aria-hidden="true" />
           </button>
         ))}
       </div>
